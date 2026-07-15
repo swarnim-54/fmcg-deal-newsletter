@@ -4,10 +4,8 @@ An agent pipeline that aggregates public news on FMCG (fast-moving consumer good
 investment activity, cleans it, scores it for relevance and source credibility, and outputs a
 short, structured, business-skimmable newsletter — plus a Streamlit demo app to run it live.
 
-Built for the Benori take-home assignment.
-
-**Demo app:** *[add your deployed Streamlit Cloud link here]*
-**GitHub repo:** *[add your repo link here]*
+**Demo app:** *https://fmcg-deal-newsletter.streamlit.app/*
+**GitHub repo:** *https://github.com/swarnim-54/fmcg-deal-newsletter/*
 
 ![Architecture diagram](assets/architecture.svg)
 
