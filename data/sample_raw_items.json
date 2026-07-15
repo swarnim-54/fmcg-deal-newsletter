@@ -1,0 +1,228 @@
+[
+  {
+    "id": "s001",
+    "title": "PepsiCo Completes $1.95 Billion Acquisition of Prebiotic Soda Brand Poppi",
+    "url": "https://www.fooddive.com/news/pepsico-poppi-acquisition-close/000001/",
+    "source_name": "Food Dive",
+    "published": "2026-07-08T09:15:00",
+    "summary": "PepsiCo has closed its previously announced acquisition of prebiotic soda maker Poppi, part of a broader push into functional and better-for-you beverages as younger consumers shift away from traditional soda.",
+    "query": "FMCG acquisition"
+  },
+  {
+    "id": "s002",
+    "title": "PepsiCo Seals Deal for Poppi in Bet on Gut-Health Soda Trend",
+    "url": "https://www.bloomberg.com/news/articles/2026-07-08/pepsico-poppi-deal-closes",
+    "source_name": "Bloomberg",
+    "published": "2026-07-08T11:40:00",
+    "summary": "PepsiCo Inc. finalized its roughly $2 billion purchase of Poppi, the prebiotic soda startup, as the beverage giant looks to capture growth in the functional drinks category.",
+    "query": "beverage company acquisition deal"
+  },
+  {
+    "id": "s003",
+    "title": "Celsius Holdings Closes $1.8 Billion Purchase of Energy Drink Rival Alani Nu",
+    "url": "https://www.reuters.com/business/celsius-alani-nu-deal-closes-2026-07-05/",
+    "source_name": "Reuters",
+    "published": "2026-07-05T14:20:00",
+    "summary": "Celsius Holdings said it has completed its acquisition of Alani Nu, consolidating two of the fastest-growing brands in the U.S. energy drink category.",
+    "query": "beverage company acquisition deal"
+  },
+  {
+    "id": "s004",
+    "title": "Hershey Finalizes Acquisition of Premium Popcorn Maker LesserEvil",
+    "url": "https://www.foodbev.com/news/hershey-lesserevil-acquisition-finalized/",
+    "source_name": "FoodBev Media",
+    "published": "2026-07-03T08:00:00",
+    "summary": "The Hershey Company has completed its acquisition of LesserEvil, a better-for-you popcorn and snack brand, as part of its strategy to expand into premium, health-oriented snacking.",
+    "query": "snacks company acquired"
+  },
+  {
+    "id": "s005",
+    "title": "Clorox Completes $2.25 Billion Acquisition of Purell Maker GOJO Industries",
+    "url": "https://www.wsj.com/business/clorox-gojo-purell-deal-2026-07-02",
+    "source_name": "The Wall Street Journal",
+    "published": "2026-07-02T13:05:00",
+    "summary": "Clorox has finalized its purchase of GOJO Industries, owner of the Purell hand sanitizer brand, expanding Clorox's presence in health and hygiene categories adjacent to its core cleaning portfolio.",
+    "query": "consumer packaged goods acquisition"
+  },
+  {
+    "id": "s006",
+    "title": "Clorox-GOJO Deal Closes, Adding Purell to Cleaning Giant's Portfolio",
+    "url": "https://www.cnbc.com/2026/07/02/clorox-gojo-purell-acquisition.html",
+    "source_name": "CNBC",
+    "published": "2026-07-02T16:30:00",
+    "summary": "Clorox announced the close of its $2.25 billion acquisition of GOJO Industries, the maker of Purell, reinforcing its move into health and hygiene adjacent to household cleaning.",
+    "query": "personal care company acquisition"
+  },
+  {
+    "id": "s007",
+    "title": "Suntory to Acquire Daiichi Sankyo's Consumer Healthcare Unit for $1.6 Billion",
+    "url": "https://www.ft.com/content/suntory-daiichi-sankyo-healthcare-deal-2026",
+    "source_name": "Financial Times",
+    "published": "2026-06-30T10:00:00",
+    "summary": "Japanese beverage giant Suntory has agreed to acquire Daiichi Sankyo Healthcare, expanding into over-the-counter and self-care consumer health products.",
+    "query": "FMCG acquisition"
+  },
+  {
+    "id": "s008",
+    "title": "Kraft Heinz Split Remains Paused as New CEO Reviews Strategy",
+    "url": "https://www.fooddive.com/news/kraft-heinz-split-paused-cahillane/000002/",
+    "source_name": "Food Dive",
+    "published": "2026-07-01T12:00:00",
+    "summary": "Kraft Heinz's plan to separate into two standalone companies remains on hold after incoming CEO Steve Cahillane paused the process in February to reassess the company's portfolio strategy.",
+    "query": "consumer packaged goods acquisition"
+  },
+  {
+    "id": "s009",
+    "title": "Unilever's Ice Cream Spin-Off Advances as Standalone Listing Nears",
+    "url": "https://www.reuters.com/business/unilever-ice-cream-spinoff-listing-2026-06-28/",
+    "source_name": "Reuters",
+    "published": "2026-06-28T09:45:00",
+    "summary": "Unilever's planned demerger of its ice cream division, which includes brands such as Magnum and Ben & Jerry's, is progressing toward an independent stock market listing later this year.",
+    "query": "FMCG merger",
+    "note_for_demo": "classified as Divestitures & Spin-offs by deal-type classifier"
+  },
+  {
+    "id": "s010",
+    "title": "Godrej Consumer Products in Talks to Acquire Regional Personal Care Brand",
+    "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/godrej-consumer-talks-acquisition/articleshow/000003.cms",
+    "source_name": "The Economic Times",
+    "published": "2026-07-09T07:30:00",
+    "summary": "Godrej Consumer Products is reportedly in early talks to acquire a mid-sized regional personal care brand as part of its strategy to strengthen its portfolio in the household and personal care segment.",
+    "query": "personal care company acquisition"
+  },
+  {
+    "id": "s011",
+    "title": "Varun Beverages Announces Investment to Expand Bottling Capacity in Africa",
+    "url": "https://www.business-standard.com/companies/news/varun-beverages-africa-investment-000004.html",
+    "source_name": "Business Standard",
+    "published": "2026-07-06T06:00:00",
+    "summary": "Varun Beverages, PepsiCo's largest franchise bottler, announced a fresh capital investment to expand production capacity across several African markets as part of its international growth strategy.",
+    "query": "private equity FMCG investment"
+  },
+  {
+    "id": "s012",
+    "title": "Private Equity Firm Takes Minority Stake in Better-For-You Snack Startup",
+    "url": "https://www.just-food.com/news/pe-minority-stake-snack-startup-000005/",
+    "source_name": "Just Food",
+    "published": "2026-07-04T15:10:00",
+    "summary": "A mid-market private equity firm has taken a minority stake in a fast-growing better-for-you snack company, valuing the startup at a significant premium to its last funding round.",
+    "query": "private equity FMCG investment"
+  },
+  {
+    "id": "s013",
+    "title": "Marico Explores Bolt-On Acquisitions in Foods Portfolio, Executives Say",
+    "url": "https://www.livemint.com/companies/news/marico-foods-acquisitions-000006.html",
+    "source_name": "Mint",
+    "published": "2026-07-07T05:20:00",
+    "summary": "Marico executives said the company continues to evaluate bolt-on acquisition opportunities to strengthen its foods portfolio, following recent additions in the health and wellness space.",
+    "query": "FMCG brand acquired"
+  },
+  {
+    "id": "s014",
+    "title": "Reckitt Reviews Strategic Options for Portfolio of Non-Core Home Care Brands",
+    "url": "https://www.reuters.com/business/reckitt-portfolio-review-home-care-2026-06-25/",
+    "source_name": "Reuters",
+    "published": "2026-06-25T08:50:00",
+    "summary": "Reckitt is reviewing strategic options, including a possible sale, for a group of non-core home care brands as it sharpens its focus on higher-growth health and hygiene categories.",
+    "query": "consumer packaged goods acquisition"
+  },
+  {
+    "id": "s015",
+    "title": "Mars-Owned Kellanova Integration on Track a Year After $36 Billion Deal",
+    "url": "https://www.fooddive.com/news/mars-kellanova-integration-update/000007/",
+    "source_name": "Food Dive",
+    "published": "2026-07-01T09:00:00",
+    "summary": "Mars said integration of Kellanova, the snacking business it acquired for roughly $36 billion, remains on track, with the combined company positioned to be a formidable global snacking player.",
+    "query": "snacks company acquired"
+  },
+  {
+    "id": "s016",
+    "title": "Ferrero's WK Kellogg Deal Closes, Adding Froot Loops and Rice Krispies",
+    "url": "https://www.foodbev.com/news/ferrero-wk-kellogg-deal-closes-000008/",
+    "source_name": "FoodBev Media",
+    "published": "2026-06-29T10:15:00",
+    "summary": "Ferrero completed its $3.1 billion acquisition of WK Kellogg, gaining U.S. cereal brands including Froot Loops and Rice Krispies and deepening its American retail presence.",
+    "query": "FMCG merger"
+  },
+  {
+    "id": "s017",
+    "title": "Local Blogger: 5 Snack Brands That Might Get Bought Out Next",
+    "url": "https://randomfoodblogger.blogspot.com/2026/07/snack-brands-acquisition-speculation.html",
+    "source_name": "Random Food Blogger",
+    "published": "2026-07-09T18:00:00",
+    "summary": "A speculative roundup of snack brands the author believes could be acquisition targets in the coming year, based on social media buzz and personal opinion.",
+    "query": "FMCG brand acquired"
+  },
+  {
+    "id": "s018",
+    "title": "Best Wireless Earbuds to Buy This Summer",
+    "url": "https://www.techreviewsdaily.com/best-wireless-earbuds-summer-2026",
+    "source_name": "Tech Reviews Daily",
+    "published": "2026-07-06T12:00:00",
+    "summary": "Our picks for the best wireless earbuds you can buy right now, covering sound quality, battery life, and value across a range of price points.",
+    "query": "FMCG acquisition"
+  },
+  {
+    "id": "s019",
+    "title": "Dabur Reports Quarterly Earnings, Beats Analyst Estimates",
+    "url": "https://www.livemint.com/companies/earnings/dabur-q1-results-000009.html",
+    "source_name": "Mint",
+    "published": "2026-07-10T07:00:00",
+    "summary": "Dabur India reported quarterly revenue and profit ahead of analyst expectations, driven by strong performance in its healthcare and home care segments.",
+    "query": "FMCG brand acquired"
+  },
+  {
+    "id": "s020",
+    "title": "Diageo Announces $500 Million Investment in Premium Spirits Distillery Expansion",
+    "url": "https://www.ft.com/content/diageo-distillery-investment-2026-07-01",
+    "source_name": "Financial Times",
+    "published": "2026-07-01T11:00:00",
+    "summary": "Diageo announced a $500 million capital investment to expand distillery capacity for its premium spirits portfolio, aiming to meet growing demand in emerging markets.",
+    "query": "private equity FMCG investment"
+  },
+  {
+    "id": "s021",
+    "title": "PRESS RELEASE: XYZ Ventures Announces Strategic Investment in HealthySnackCo",
+    "url": "https://www.businesswire.com/news/home/20260708/xyz-ventures-healthysnackco-investment",
+    "source_name": "BusinessWire",
+    "published": "2026-07-08T06:00:00",
+    "summary": "XYZ Ventures today announced a strategic growth investment in HealthySnackCo, a fast-growing better-for-you snack brand, to accelerate national retail distribution.",
+    "query": "private equity FMCG investment"
+  },
+  {
+    "id": "s022",
+    "title": "Nestle Weighs Sale of Underperforming Bottled Water Brands in Europe",
+    "url": "https://www.reuters.com/business/nestle-bottled-water-sale-europe-2026-07-02/",
+    "source_name": "Reuters",
+    "published": "2026-07-02T09:30:00",
+    "summary": "Nestle is exploring the sale of several underperforming bottled water brands in Europe as it continues to streamline its portfolio toward higher-growth categories.",
+    "query": "food and beverage company acquires"
+  },
+  {
+    "id": "s023",
+    "title": "Tata Consumer Products to Acquire Stake in D2C Beverage Startup",
+    "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/tata-consumer-d2c-stake-000010.cms",
+    "source_name": "The Economic Times",
+    "published": "2026-07-09T13:45:00",
+    "summary": "Tata Consumer Products has agreed to acquire a significant minority stake in a direct-to-consumer functional beverage startup, marking its latest bet on emerging wellness categories.",
+    "query": "beverage company acquisition deal"
+  },
+  {
+    "id": "s024",
+    "title": "City Council Approves New Zoning Rules for Downtown Development",
+    "url": "https://www.localcitynews.com/city-council-zoning-2026-07-09",
+    "source_name": "Local City News",
+    "published": "2026-07-09T20:00:00",
+    "summary": "The city council voted to approve new zoning regulations aimed at encouraging mixed-use development in the downtown core.",
+    "query": "consumer goods acquisition deal"
+  },
+  {
+    "id": "s025",
+    "title": "Colgate-Palmolive Explores Bolt-On M&A in Oral Care and Personal Wellness",
+    "url": "https://www.cnbc.com/2026/07/05/colgate-palmolive-ma-oral-care-wellness.html",
+    "source_name": "CNBC",
+    "published": "2026-07-05T10:20:00",
+    "summary": "Colgate-Palmolive executives said the company is actively evaluating bolt-on acquisition targets in oral care and personal wellness to complement organic growth.",
+    "query": "personal care company acquisition"
+  }
+]

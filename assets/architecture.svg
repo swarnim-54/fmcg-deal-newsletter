@@ -1,0 +1,100 @@
+<svg viewBox="0 0 1200 640" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="600" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#1a202c">FMCG Deal Intelligence Newsletter — Agent Architecture</text>
+
+  <!-- Stage 1: Ingestion -->
+  <rect x="30" y="80" width="220" height="150" rx="10" fill="#ebf8ff" stroke="#3182ce" stroke-width="2"/>
+  <text x="140" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#2c5282">1. INGESTION</text>
+  <text x="140" y="128" text-anchor="middle" font-size="11" fill="#2d3748">Google News RSS</text>
+  <text x="140" y="144" text-anchor="middle" font-size="11" fill="#2d3748">10 FMCG-deal search</text>
+  <text x="140" y="158" text-anchor="middle" font-size="11" fill="#2d3748">queries, N-day window</text>
+  <text x="140" y="180" text-anchor="middle" font-size="10" fill="#4a5568" font-style="italic">pluggable: NewsAPI,</text>
+  <text x="140" y="194" text-anchor="middle" font-size="10" fill="#4a5568" font-style="italic">GNews, Bing News...</text>
+  <text x="140" y="216" text-anchor="middle" font-size="10" fill="#718096">pipeline/ingest.py</text>
+
+  <!-- Stage 2: Cleaning/Dedup -->
+  <rect x="290" y="80" width="220" height="150" rx="10" fill="#faf5ff" stroke="#805ad5" stroke-width="2"/>
+  <text x="400" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#553c9a">2. CLEAN &amp; DE-DUP</text>
+  <text x="400" y="128" text-anchor="middle" font-size="11" fill="#2d3748">Exact match (URL/title)</text>
+  <text x="400" y="144" text-anchor="middle" font-size="11" fill="#2d3748">TF-IDF cosine similarity</text>
+  <text x="400" y="160" text-anchor="middle" font-size="11" fill="#2d3748">+ shared-entity check</text>
+  <text x="400" y="182" text-anchor="middle" font-size="10" fill="#4a5568" font-style="italic">clusters same-deal articles,</text>
+  <text x="400" y="196" text-anchor="middle" font-size="10" fill="#4a5568" font-style="italic">keeps best representative</text>
+  <text x="400" y="216" text-anchor="middle" font-size="10" fill="#718096">pipeline/dedupe.py</text>
+
+  <!-- Stage 3: Scoring -->
+  <rect x="550" y="80" width="240" height="150" rx="10" fill="#fffaf0" stroke="#dd6b20" stroke-width="2"/>
+  <text x="670" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#9c4221">3. SCORE</text>
+  <text x="670" y="128" text-anchor="middle" font-size="11" fill="#2d3748">Relevance: FMCG lexicon +</text>
+  <text x="670" y="144" text-anchor="middle" font-size="11" fill="#2d3748">deal-keyword match, weighted</text>
+  <text x="670" y="166" text-anchor="middle" font-size="11" fill="#2d3748">Credibility: tiered publisher</text>
+  <text x="670" y="182" text-anchor="middle" font-size="11" fill="#2d3748">list + corroboration boost</text>
+  <text x="670" y="216" text-anchor="middle" font-size="10" fill="#718096">pipeline/relevance.py · credibility.py</text>
+
+  <!-- Stage 4: Newsletter -->
+  <rect x="830" y="80" width="220" height="150" rx="10" fill="#f0fff4" stroke="#38a169" stroke-width="2"/>
+  <text x="940" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#276749">4. NEWSLETTER</text>
+  <text x="940" y="128" text-anchor="middle" font-size="11" fill="#2d3748">Rank + group by deal type</text>
+  <text x="940" y="144" text-anchor="middle" font-size="11" fill="#2d3748">Headline deals + sections</text>
+  <text x="940" y="166" text-anchor="middle" font-size="11" fill="#2d3748">Extractive blurbs (default)</text>
+  <text x="940" y="182" text-anchor="middle" font-size="10" fill="#4a5568" font-style="italic">optional LLM polish pass</text>
+  <text x="940" y="216" text-anchor="middle" font-size="10" fill="#718096">pipeline/newsletter.py</text>
+
+  <!-- arrows between stages -->
+  <line x1="250" y1="155" x2="288" y2="155" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="510" y1="155" x2="548" y2="155" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="790" y1="155" x2="828" y2="155" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Orchestration -->
+  <rect x="30" y="270" width="1020" height="60" rx="8" fill="#f7fafc" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="540" y="295" text-anchor="middle" font-size="12" fill="#4a5568">pipeline/run_pipeline.py — CLI orchestrator (runs 1→4 end-to-end, writes data/*.csv + *.json + newsletter.md)</text>
+  <text x="540" y="315" text-anchor="middle" font-size="10" fill="#718096">callable headless (e.g. on a schedule/cron) independent of the UI below</text>
+
+  <line x1="140" y1="230" x2="140" y2="268" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="400" y1="230" x2="400" y2="268" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="670" y1="230" x2="670" y2="268" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="940" y1="230" x2="940" y2="268" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Outputs -->
+  <rect x="30" y="380" width="230" height="110" rx="8" fill="#fefcbf" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="145" y="403" text-anchor="middle" font-size="12" font-weight="700" fill="#744210">Raw / scored data</text>
+  <text x="145" y="424" text-anchor="middle" font-size="10" fill="#2d3748">raw_items.json</text>
+  <text x="145" y="440" text-anchor="middle" font-size="10" fill="#2d3748">deduped_scored.csv</text>
+  <text x="145" y="456" text-anchor="middle" font-size="10" fill="#2d3748">deduped_scored.json</text>
+
+  <rect x="290" y="380" width="230" height="110" rx="8" fill="#fefcbf" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="405" y="403" text-anchor="middle" font-size="12" font-weight="700" fill="#744210">Newsletter artefacts</text>
+  <text x="405" y="424" text-anchor="middle" font-size="10" fill="#2d3748">newsletter_structure.json</text>
+  <text x="405" y="440" text-anchor="middle" font-size="10" fill="#2d3748">newsletter.md</text>
+  <text x="405" y="456" text-anchor="middle" font-size="10" fill="#2d3748">newsletter.docx (exported)</text>
+
+  <rect x="550" y="380" width="240" height="110" rx="8" fill="#bee3f8" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="670" y="403" text-anchor="middle" font-size="12" font-weight="700" fill="#1a365d">Streamlit demo app</text>
+  <text x="670" y="424" text-anchor="middle" font-size="10" fill="#2d3748">app.py — run pipeline,</text>
+  <text x="670" y="440" text-anchor="middle" font-size="10" fill="#2d3748">skim newsletter, inspect</text>
+  <text x="670" y="456" text-anchor="middle" font-size="10" fill="#2d3748">scored data, download files</text>
+
+  <rect x="830" y="380" width="220" height="110" rx="8" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="940" y="403" text-anchor="middle" font-size="12" font-weight="700" fill="#1a202c">Business user</text>
+  <text x="940" y="424" text-anchor="middle" font-size="10" fill="#2d3748">Skims headline deals,</text>
+  <text x="940" y="440" text-anchor="middle" font-size="10" fill="#2d3748">clicks through to source,</text>
+  <text x="940" y="456" text-anchor="middle" font-size="10" fill="#2d3748">downloads Word/Excel copy</text>
+
+  <line x1="140" y1="330" x2="145" y2="378" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="940" y1="330" x2="405" y2="378" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="940" y1="330" x2="670" y2="378" stroke="#a0aec0" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="520" y1="435" x2="548" y2="435" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="790" y1="435" x2="828" y2="435" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Legend -->
+  <text x="30" y="560" font-size="12" font-weight="700" fill="#1a202c">Design principles</text>
+  <text x="30" y="582" font-size="11" fill="#2d3748">• No API key required to run the demo (RSS ingestion, rule-based scoring, extractive newsletter)</text>
+  <text x="30" y="600" font-size="11" fill="#2d3748">• Every stage is deterministic and independently testable — pipeline logic is fully decoupled from the Streamlit UI</text>
+  <text x="30" y="618" font-size="11" fill="#2d3748">• Relevance and credibility scores are rule-based, not black-box ML, so every score is explainable to a business reviewer</text>
+</svg>

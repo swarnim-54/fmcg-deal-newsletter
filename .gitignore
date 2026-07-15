@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+data/raw_items.json
+data/deduped_scored.csv
+data/deduped_scored.json
+data/newsletter_structure.json
+data/newsletter.md
+.streamlit/secrets.toml
+*.pdf
